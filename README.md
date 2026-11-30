@@ -60,7 +60,7 @@ stateDiagram-v2
 ## Struktur Proyek
 
 ```
-Brightness-Control-With-Hand-Gesture/
+Brightness-Control-With-Hand-Detaction/
 ├── Brighteness.py               # Program utama
 ├── hand_landmarker.task         # Model MediaPipe untuk deteksi tangan
 ├── requirements.txt             # Daftar dependensi Python
@@ -87,7 +87,7 @@ Brightness-Control-With-Hand-Gesture/
 
    ```bash
    git clone https://github.com/<username>/<nama-repo>.git
-   cd Brightness-Control-With-Hand-Gesture
+   cd Brightness-Control-With-Hand-Detaction
    ```
 
 2. **(Opsional) Buat virtual environment**
