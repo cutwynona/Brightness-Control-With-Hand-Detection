@@ -86,7 +86,7 @@ Brightness-Control-With-Hand-Detaction/
 1. **Clone repositori**
 
    ```bash
-   git clone https://github.com/<username>/<nama-repo>.git
+   git clone https://github.com/cutwynona/Brightness-Control-With-Hand-Detection.git
    cd Brightness-Control-With-Hand-Detaction
    ```
 
