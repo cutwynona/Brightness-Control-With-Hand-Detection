@@ -1,4 +1,4 @@
-# Kontrol Tangan
+# Brightness-Control-With-Hand-Detection
 
 Aplikasi pengatur kecerahan layar laptop menggunakan gestur tangan melalui webcam, tanpa menyentuh keyboard maupun trackpad.
 
