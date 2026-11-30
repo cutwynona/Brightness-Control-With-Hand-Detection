@@ -1,10 +1,10 @@
-# Brightness Control With Hand Detaction
+# Brightness Control With Hand Detection
 
 Aplikasi pengatur kecerahan layar laptop menggunakan gestur tangan melalui webcam, tanpa menyentuh keyboard maupun trackpad.
 
 ## Tentang Proyek
 
-**Brightness Control With Hand Detaction** adalah aplikasi yang memungkinkan pengguna mengatur **kecerahan layar** menggunakan gestur tangan yang ditangkap lewat kamera (webcam) laptop. Program ini dikembangkan dari proyek UTS sebelumnya dengan banyak peningkatan pada akurasi, kenyamanan, dan efisiensi daya.
+**Brightness Control With Hand Detection** adalah aplikasi yang memungkinkan pengguna mengatur **kecerahan layar** menggunakan gestur tangan yang ditangkap lewat kamera (webcam) laptop. Program ini dikembangkan dari proyek UTS sebelumnya dengan banyak peningkatan pada akurasi, kenyamanan, dan efisiensi daya.
 
 Aplikasi ini berguna ketika tangan sedang tidak bisa menyentuh laptop, misalnya saat **memasak, bekerja di bengkel, atau tangan sedang kotor**.
 
@@ -60,7 +60,7 @@ stateDiagram-v2
 ## Struktur Proyek
 
 ```
-Brightness-Control-With-Hand-Detaction/
+Brightness-Control-With-Hand-Detection/
 ├── Brighteness.py               # Program utama
 ├── hand_landmarker.task         # Model MediaPipe untuk deteksi tangan
 ├── requirements.txt             # Daftar dependensi Python
@@ -87,7 +87,7 @@ Brightness-Control-With-Hand-Detaction/
 
    ```bash
    git clone https://github.com/cutwynona/Brightness-Control-With-Hand-Detection.git
-   cd Brightness-Control-With-Hand-Detaction
+   cd Brightness-Control-With-Hand-Detection
    ```
 
 2. **(Opsional) Buat virtual environment**
