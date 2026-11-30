@@ -1,10 +1,10 @@
-# Brightness-Control-With-Hand-Detection
+# Brightness Control With Hand Gesture
 
 Aplikasi pengatur kecerahan layar laptop menggunakan gestur tangan melalui webcam, tanpa menyentuh keyboard maupun trackpad.
 
 ## Tentang Proyek
 
-**Kontrol Tangan** adalah aplikasi yang memungkinkan pengguna mengatur **kecerahan layar** menggunakan gestur tangan yang ditangkap lewat kamera (webcam) laptop. Program ini dikembangkan dari proyek UTS (`Brighteness.py`) dengan banyak peningkatan pada akurasi, kenyamanan, dan efisiensi daya.
+**Brightness Control With Hand Gesture** adalah aplikasi yang memungkinkan pengguna mengatur **kecerahan layar** menggunakan gestur tangan yang ditangkap lewat kamera (webcam) laptop. Program ini dikembangkan dari proyek UTS sebelumnya dengan banyak peningkatan pada akurasi, kenyamanan, dan efisiensi daya.
 
 Aplikasi ini berguna ketika tangan sedang tidak bisa menyentuh laptop, misalnya saat **memasak, bekerja di bengkel, atau tangan sedang kotor**.
 
@@ -60,8 +60,8 @@ stateDiagram-v2
 ## Struktur Proyek
 
 ```
-kontrol_tangan_uas/
-├── kontrol_tangan.py            # Program utama
+Brightness-Control-With-Hand-Gesture/
+├── Brighteness.py               # Program utama
 ├── hand_landmarker.task         # Model MediaPipe untuk deteksi tangan
 ├── requirements.txt             # Daftar dependensi Python
 ├── jalankan.bat                 # Jalankan dengan jendela kamera
@@ -87,7 +87,7 @@ kontrol_tangan_uas/
 
    ```bash
    git clone https://github.com/<username>/<nama-repo>.git
-   cd kontrol_tangan_uas
+   cd Brightness-Control-With-Hand-Gesture
    ```
 
 2. **(Opsional) Buat virtual environment**
@@ -105,7 +105,7 @@ kontrol_tangan_uas/
    pip install -r requirements.txt
    ```
 
-4. **Pastikan** file `hand_landmarker.task` berada di folder yang sama dengan `kontrol_tangan.py`.
+4. **Pastikan** file `hand_landmarker.task` berada di folder yang sama dengan `Brighteness.py`.
 
 ## ▶ Cara Menjalankan
 
@@ -114,7 +114,7 @@ kontrol_tangan_uas/
 Klik dua kali `jalankan.bat`, atau lewat terminal:
 
 ```bash
-python kontrol_tangan.py
+python Brighteness.py
 ```
 
 ### Tanpa jendela (background)
@@ -138,7 +138,7 @@ Klik dua kali `jalankan_tanpa_jendela.bat`. Untuk menghentikannya, jalankan `hen
 Contoh:
 
 ```bash
-python kontrol_tangan.py --indeks-kamera 1 --mulai-aktif
+python Brighteness.py --indeks-kamera 1 --mulai-aktif
 ```
 
 ### Tombol keyboard (saat jendela tampil)
@@ -162,7 +162,7 @@ Panjang cubitan tiap orang berbeda. Kalibrasi membuat 0% dan 100% kecerahan sesu
 
 ## Konfigurasi
 
-Parameter dapat diubah langsung di bagian **KONFIGURASI** pada `kontrol_tangan.py`:
+Parameter dapat diubah langsung di bagian **KONFIGURASI** pada `Brighteness.py`:
 
 | Parameter | Default | Keterangan |
 |---|:---:|---|
@@ -197,7 +197,7 @@ Jika ada dua tangan di frame, tangan yang **paling besar** (paling dekat kamera)
 | Masalah | Solusi |
 |---|---|
 | `Kamera tidak dapat dibuka` | Tutup aplikasi lain yang memakai kamera, atau coba `--indeks-kamera 1`. |
-| `File hand_landmarker.task tidak ditemukan` | Letakkan file model di folder yang sama dengan `kontrol_tangan.py`. |
+| `File hand_landmarker.task tidak ditemukan` | Letakkan file model di folder yang sama dengan `Brighteness.py`. |
 | `Modul screen_brightness_control belum terpasang` | Jalankan `pip install -r requirements.txt`. |
 | Kecerahan tidak berubah | Monitor eksternal tertentu tidak mendukung kontrol software (DDC/CI). Coba pada layar laptop. |
 | Gestur sulit terdeteksi | Pastikan pencahayaan cukup dan seluruh telapak tangan terlihat jelas di kamera. |
